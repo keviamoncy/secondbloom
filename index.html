@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SecondBloom</title>
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#f4f1ea;
+color:#333;
+}
+
+/* HEADER */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 40px;
+background:white;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.logo{
+display:flex;
+align-items:center;
+font-size:22px;
+font-weight:bold;
+}
+
+.logo img{
+height:35px;
+margin-right:10px;
+}
+
+.signin{
+font-weight:bold;
+cursor:pointer;
+}
+
+/* HERO */
+
+.hero{
+height:450px;
+
+background-image: linear-gradient(
+rgba(0,0,0,0.45),
+rgba(0,0,0,0.45)
+), url("bottle-lamp.jpg");
+
+background-size:cover;
+background-position:center;
+
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+
+text-align:center;
+color:white;
+}
+
+.hero h1{
+font-size:52px;
+margin-bottom:10px;
+text-shadow:0px 3px 10px rgba(0,0,0,0.7);
+}
+
+.hero p{
+font-size:22px;
+text-shadow:0px 2px 8px rgba(0,0,0,0.7);
+}
+
+/* SECTIONS */
+
+.section{
+padding:60px 12%;
+text-align:center;
+}
+
+.section h2{
+margin-bottom:25px;
+}
+
+/* SHOP GRID */
+
+.grid{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:25px;
+}
+
+.card{
+background:white;
+width:250px;
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+.card h3{
+margin:12px;
+}
+
+/* FEATURE IMAGES */
+
+.feature-img{
+width:350px;
+border-radius:10px;
+margin:20px;
+box-shadow:0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+background:#4f6d54;
+color:white;
+padding:25px;
+margin-top:40px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+<div class="logo">
+<img src="leaf-logo.png">
+SecondBloom
+</div>
+
+<div class="signin">
+Sign In
+</div>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<h1>Welcome to SecondBloom</h1>
+<p>Where waste finds beauty.</p>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="section">
+
+<h2>About SecondBloom</h2>
+
+<p style="max-width:700px;margin:auto;">
+SecondBloom is a sustainable home decor brand dedicated to giving discarded materials a second life. By transforming everyday waste into creative and meaningful products, we combine craftsmanship, sustainability and design. Every item we create tells a story of renewal and creativity.
+</p>
+
+</section>
+
+<!-- SHOP -->
+
+<section class="section">
+
+<h2>Shop</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="bottle-lamp.jpg">
+<h3>Bottle Lamps</h3>
+</div>
+
+<div class="card">
+<img src="fabric-pillow.jpg">
+<h3>Fabric Decor</h3>
+</div>
+
+<div class="card">
+<img src="guitar-shelf.jpg">
+<h3>Wall Decor</h3>
+</div>
+
+<div class="card">
+<img src="tin-planters.jpg">
+<h3>Planters</h3>
+</div>
+
+</div>
+
+</section>
+
+<!-- MAKE YOUR OWN -->
+
+<section class="section">
+
+<h2>Make Your Own</h2>
+
+<p style="max-width:650px;margin:auto;">
+Design your own decor piece by choosing materials, colors and styles. From painted bottles to wooden art pieces and scrap fabric creations, you can personalize something unique while helping reduce waste.
+</p>
+
+<img src="custom-art.jpg" class="feature-img">
+<img src="fabric-bag.jpg" class="feature-img">
+
+</section>
+
+<!-- SEND YOUR OWN -->
+
+<section class="section">
+
+<h2>Send Your Own</h2>
+
+<p style="max-width:650px;margin:auto;">
+Have an old jar, bottle or item you don't use anymore? Send it to us and we will transform it into a beautiful decor piece like a planter, lamp or wall art. Your old items can bloom again.
+</p>
+
+<img src="jar-planter.jpg" class="feature-img">
+
+</section>
+
+<!-- COMMUNITY IMPACT -->
+
+<section class="section">
+
+<h2>Community Impact</h2>
+
+<p style="max-width:700px;margin:auto;">
+SecondBloom supports sustainability and local creativity. By upcycling materials that would otherwise be discarded, we reduce waste and encourage eco-friendly living. Every purchase helps promote responsible consumption and supports artisans who believe in sustainable design.
+</p>
+
+</section>
+
+<footer>
+
+© 2026 SecondBloom | Where waste finds beauty
+
+</footer>
+
+</body>
+</html>
